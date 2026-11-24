@@ -177,6 +177,71 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
 
 <div class='paper-box floating-card'>
   <div class='paper-box-image'>
+    <video class="publication-cover-video publication-cover-video-wide" autoplay loop muted playsinline controls preload="metadata" aria-label="Tacinf technical report video">
+      <source src='images/tacinf.mp4' type='video/mp4'>
+    </video>
+    <div class="badge">NVIDIA Technical Report</div>
+  </div>
+  <div class='paper-box-text'>
+    <h3>Tacinf: A Unified Tactile Infrastructure for Robot Manipulation</h3>
+    <div class="authors"><a href="https://changerc77.github.io/"><strong>Xiangyu Chen</strong></a><sup>*</sup>, <a href="https://nathanwu7.github.io/">Qiwei Wu</a><sup>*</sup>, Xin Xiang<sup>*</sup>, Rui Zhang<sup>*</sup>, Yihang Kang, Weiran Chen, Zikang Xie, Yangfan Li, Tao Wang, Xiangzheng Wang, Tianyi Bi, Zhiyan Zhang, Xianpeng Wang, Mingqian Zhou, Yan Yu, Chuanyu Li, <a href="https://victor-roboneo.github.io/">Wenjie Zhang</a>, Tao Li, Weihua Zhang<sup>†</sup>, <a href="https://scholar.google.com/citations?hl=en&amp;user=Mu__bJEAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Renjing Xu</a><sup>†</sup>, Junjie Lai</div>
+    <div class="venue">NVIDIA Technical Report</div>
+    <div class="links">
+      <a href="https://tacinf.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Homepage</a>
+      <a href="https://arxiv.org/pdf/2611.29240" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
+    </div>
+  </div>
+</div>
+
+<div class='paper-box floating-card'>
+  <div class='paper-box-image'>
+    <video class="publication-cover-video publication-cover-video-wide" autoplay loop muted playsinline controls preload="metadata" poster='images/vtla-rl-poster.png' aria-label="VTLA-RL video">
+      <source src='images/vtla-rl.mp4' type='video/mp4'>
+    </video>
+    <div class="badge">arXiv 2027</div>
+  </div>
+  <div class='paper-box-text'>
+    <h3>VTLA-RL: Learning Visuotactile Policies for Load-Adaptive Grasping</h3>
+    <div class="authors"><a href="https://nathanwu7.github.io/">Qiwei Wu</a><sup>*</sup>, Qixuan LI<sup>*</sup>, Xin Xiang<sup>*</sup>, <a href="https://changerc77.github.io/"><strong>Xiangyu Chen</strong></a>, Xiang Xiao, Daochen Shi, Ruihua Zhang, <a href="https://scholar.google.com/citations?hl=en&amp;user=Mu__bJEAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Renjing Xu</a></div>
+    <div class="venue"><span class="accent-text">arXiv preprint</span>, 2027</div>
+    <div class="links">
+      <a href="https://arxiv.org/pdf/2611.28752" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
+    </div>
+  </div>
+</div>
+
+<div class='paper-box floating-card'>
+  <div class='paper-box-image'>
+    <video class="publication-cover-video publication-cover-video-wide" autoplay loop muted playsinline controls preload="metadata" aria-label="UniVEP video">
+      <source src='images/univep.mp4' type='video/mp4'>
+    </video>
+    <div class="badge">arXiv 2027</div>
+  </div>
+  <div class='paper-box-text'>
+    <h3>UniVEP: Unifying Velocity and Endpoint Prediction for Robot Manipulation</h3>
+    <div class="authors">Zhengtu Liang<sup>*</sup>, <a href="https://kolakivy.github.io/">Qiwei Liang</a><sup>*</sup>, <a href="https://www.lintao.online">Tao Lin</a>, Shihang Weng, Boyang Cai, <a href="https://changerc77.github.io/"><strong>Xiangyu Chen</strong></a>, Yikeng Chen, Jiaming Liang, Bohan Tan, <a href="https://scholar.google.com/citations?hl=en&amp;user=Mu__bJEAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Renjing Xu</a></div>
+    <div class="venue"><span class="accent-text">arXiv preprint</span>, 2027</div>
+    <div class="links">
+      <a href="https://arxiv.org/pdf/2611.26103" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
+      <a href="https://tutuliang904.github.io/UniVEP" class="btn-accent"><i class="fas fa-globe"></i> Project Page</a>
+    </div>
+  </div>
+</div>
+
+<div class='paper-box floating-card'>
+  <div class='paper-box-image'>
+    <img src='images/hive-figure.png' alt="HIVE method overview figure" width="100%">
+    <div class="badge">arXiv 2027</div>
+  </div>
+  <div class='paper-box-text'>
+    <h3>HIVE: History-Initialized Visuomotor Evolution with a Compact Visual Bottleneck for Robotic Manipulation</h3>
+    <div class="authors">Boyang Cai, Shihang Weng, <a href="https://kolakivy.github.io/">Qiwei Liang</a>, Zhengtu Liang, <a href="https://changerc77.github.io/"><strong>Xiangyu Chen</strong></a>, <a href="https://victor-roboneo.github.io/">Wenjie Zhang</a>, Yu Yan, Jiawei Li, <a href="https://scholar.google.com/citations?hl=en&amp;user=Mu__bJEAAAAJ&amp;view_op=list_works&amp;sortby=pubdate">Renjing Xu</a><sup>*</sup></div>
+    <div class="venue"><span class="accent-text">arXiv preprint</span>, 2027</div>
+  </div>
+</div>
+
+<div class='paper-box floating-card'>
+  <div class='paper-box-image'>
     <div class="badge">arXiv 2027</div>
     <img src='images/LumiBench.png' alt="LumiBench teaser" width="100%">
   </div>
@@ -211,7 +276,7 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
 <div class='paper-box floating-card'>
   <div class='paper-box-image'>
     <div class="badge">arXiv 2027</div>
-    <video class="publication-cover-video" autoplay loop muted playsinline preload="metadata" aria-label="RoboNVS Scene 1 comparison video">
+    <video class="publication-cover-video" autoplay loop muted playsinline controls preload="metadata" aria-label="RoboNVS Scene 1 comparison video">
       <source src='images/robonvs_scene1_ours.mp4' type='video/mp4'>
     </video>
   </div>
@@ -302,7 +367,7 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
 <div class='paper-box floating-card paper-box--competition'>
   <div class='paper-box-image'>
     <div class="badge">2026</div>
-    <video class="competition-cover-video" autoplay loop muted playsinline preload="auto" aria-label="Robot Warrior Challenge 2026 wheel-legged demo">
+    <video class="competition-cover-video" autoplay loop muted playsinline controls preload="auto" aria-label="Robot Warrior Challenge 2026 wheel-legged demo">
       <source src='video/wheel-legged-autonomous.mp4?v=7' type='video/mp4'>
     </video>
   </div>
@@ -318,7 +383,7 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
 <div class='paper-box floating-card paper-box--competition'>
   <div class='paper-box-image'>
     <div class="badge">2026</div>
-    <video class="competition-cover-video" autoplay loop muted playsinline preload="auto" aria-label="Robot Warrior Challenge 2026 wheel-legged teleoperation demo">
+    <video class="competition-cover-video" autoplay loop muted playsinline controls preload="auto" aria-label="Robot Warrior Challenge 2026 wheel-legged teleoperation demo">
       <source src='video/wheel-legged-teleoperation.mp4?v=4' type='video/mp4'>
     </video>
   </div>
@@ -577,7 +642,7 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
 <div class='paper-box floating-card'>
   <div class='paper-box-image'>
     <div class="badge">iFlytek</div>
-    <video class="publication-cover-video" autoplay loop muted playsinline preload="metadata" aria-label="VLM for mobile manipulation">
+    <video class="publication-cover-video" autoplay loop muted playsinline controls preload="metadata" aria-label="VLM for mobile manipulation">
       <source src='images/llm-mobile-manipulation.mp4' type='video/mp4'>
     </video>
   </div>
