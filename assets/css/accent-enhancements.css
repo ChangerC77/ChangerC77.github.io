@@ -435,6 +435,32 @@ body {
   color: white !important;
 }
 
+.research-group {
+  border-top: 1px solid #dbe2e9;
+}
+
+.research-group > summary {
+  display: list-item;
+  padding: 0.85rem 0.25rem;
+  color: var(--primary-color);
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.research-group > summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.research-group > summary small {
+  display: inline-block;
+  margin-left: 0.4em;
+  color: #546573;
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
 /* 现代化的 paper-box 样式 - 优雅的学术论文展示 */
 .paper-box {
   display: flex !important;

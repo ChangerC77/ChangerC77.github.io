@@ -34,6 +34,7 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
 
 # <i class="fas fa-fire"></i> News
 <ul class="about-section-list">
+  <li><em>2026.12</em>: DreamTrajectory was accepted to <span class="accent-text">AAAI 2027</span>.</li>
   <li><em>2026.08</em>: I am honored to be invited as a <span class="accent-text">guest</span> to join the <a href="https://mp.weixin.qq.com/s/MNDzyBpnrSn6T2GSoymPPg" class="accent-text accent-text-link">WRC 2026 RoboParty Talk</a>.</li>
   <li><em>2026.06</em>: My team won the <span class="accent-text">First Place</span> 🏆 in the <a href="https://wbcdcompetition.github.io/" class="accent-text accent-text-link">ICRA 2026 What Bimanuals Can Do (WBCD) Challenge (Vienna)</a>.</li>
   <li><em>2026.04</em>: My team won the <span class="accent-text">Third Place</span> 🥉 & <span class="accent-text">Robot Warrior Speed Award</span>, and the <span class="accent-text">Robot Warrior Intelligent Mobility Award</span> 🏆 in the <a href="https://kw.beijing.gov.cn/xwdt/kcyx/kcyxkchd/202604/t20260421_4598849.html" class="accent-text accent-text-link">Robot Warrior Challenge 2026</a>.</li>
@@ -175,6 +176,22 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
 # <i class="fas fa-file-alt"></i> Publications
 <p>(<sup>&dagger;</sup>: corresponding author; <sup>*</sup>: equal contribution)</p>
 
+<details class="research-group" open>
+  <summary>Tactile Sensing &amp; Manipulation <small>3 papers</small></summary>
+
+<div class='paper-box floating-card'>
+  <div class='paper-box-image'>
+    <img src='images/open-x-tactile.png' alt="Open X-Tactile dataset overview" width="100%">
+  </div>
+  <div class='paper-box-text'>
+    <h3>Open X-Tactile: Toward Generalist Tactile Policies through Large-Scale Community Datasets</h3>
+    <p>Open X-Tactile brings tactile datasets from multiple labs into a common format so researchers can train robot policies across sensors and platforms.</p>
+    <div class="links">
+      <a href="https://open-x-tactile.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Homepage</a>
+    </div>
+  </div>
+</div>
+
 <div class='paper-box floating-card'>
   <div class='paper-box-image'>
     <video class="publication-cover-video publication-cover-video-wide" autoplay loop muted playsinline controls preload="metadata" aria-label="Tacinf technical report video">
@@ -209,6 +226,10 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
     </div>
   </div>
 </div>
+</details>
+
+<details class="research-group">
+  <summary>Vision-Based Manipulation <small>7 papers</small></summary>
 
 <div class='paper-box floating-card'>
   <div class='paper-box-image'>
@@ -223,7 +244,7 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
     <div class="venue"><span class="accent-text">arXiv preprint</span>, 2027</div>
     <div class="links">
       <a href="https://arxiv.org/pdf/2611.26103" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
-      <a href="https://tutuliang904.github.io/UniVEP" class="btn-accent"><i class="fas fa-globe"></i> Project Page</a>
+      <a href="https://tutuliang904.github.io/UniVEP" class="btn-accent"><i class="fas fa-globe"></i> Homepage</a>
     </div>
   </div>
 </div>
@@ -252,23 +273,7 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
     <p>We propose LumiBench, a physical benchmark for evaluating the illumination robustness of robotic manipulation policies across varying lighting conditions.</p>
     <div class="links">
       <a href="https://pangym666.github.io/LumiBench/" class="btn-accent"><i class="fas fa-globe"></i> Homepage</a>
-    </div>
-  </div>
-</div>
-
-<div class='paper-box floating-card'>
-  <div class='paper-box-image'>
-    <div class="badge">arXiv 2027</div>
-    <img src='images/AAAI_2026.gif' alt="DreamTrajectory teaser" width="100%">
-  </div>
-  <div class='paper-box-text'>
-    <h3>DreamTrajectory: Trajectory-Guided Action Generation with World Model Alignment for Mobile Manipulation</h3>
-    <div class="authors"><a href="https://openreview.net/profile?id=~Zheng_Yang8">Zheng Yang</a><sup>*</sup>, <a href="https://victor-roboneo.github.io/">Wenjie Zhang</a><sup>*</sup>, <strong>Xiangyu Chen</strong>, <a href="https://songwxuan.github.io/">Wenxuan Song</a>, Xianpeng Wang, Yihang Kang, Wen Chen, Lujia Wang, <a href="https://scholar.google.com/citations?hl=en&user=Mu__bJEAAAAJ&view_op=list_works&sortby=pubdate">Renjing Xu</a>, <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/CHU-Xiaowen/xwchu">Xiaowen Chu</a></div>
-    <div class="venue"><span class="accent-text">arXiv preprint</span>, 2027</div>
-    <p>We propose DreamTrajectory, a trajectory-guided action generation framework with world model alignment for mobile manipulation.</p>
-    <div class="links">
-      <a href="https://victor-roboneo.github.io/DreamTrajectory/" class="btn-accent"><i class="fas fa-globe"></i> Homepage</a>
-      <a href="https://arxiv.org/abs/2608.01381" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
+      <a href="https://arxiv.org/html/2612.01180" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
     </div>
   </div>
 </div>
@@ -289,6 +294,23 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
       <a href="https://youngyng.github.io/RoboNVS.github.io/" class="btn-accent"><i class="fas fa-globe"></i> Homepage</a>
       <a href="https://arxiv.org/abs/2603.26757" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
       <a href="https://github.com/YoungYNG/RoboNVS" class="btn-accent"><i class="fab fa-github"></i> Code</a>
+    </div>
+  </div>
+</div>
+
+<div class='paper-box floating-card'>
+  <div class='paper-box-image'>
+    <div class="badge">AAAI 2027</div>
+    <img src='images/AAAI_2026.gif' alt="DreamTrajectory teaser" width="100%">
+  </div>
+  <div class='paper-box-text'>
+    <h3>DreamTrajectory: Trajectory-Guided Action Generation with World Model Alignment for Mobile Manipulation</h3>
+    <div class="authors"><strong>Xiangyu Chen</strong><sup>*</sup>, <a href="https://openreview.net/profile?id=~Zheng_Yang8">Zheng Yang</a><sup>*</sup>, <a href="https://victor-roboneo.github.io/">Wenjie Zhang</a><sup>*</sup>, <a href="https://songwxuan.github.io/">Wenxuan Song</a>, Xianpeng Wang, Yihang Kang, Wen Chen, Lujia Wang, <a href="https://scholar.google.com/citations?hl=en&user=Mu__bJEAAAAJ&view_op=list_works&sortby=pubdate">Renjing Xu</a>, <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/CHU-Xiaowen/xwchu">Xiaowen Chu</a></div>
+    <div class="venue"><span class="accent-text">AAAI Conference on Artificial Intelligence (AAAI)</span>, 2027</div>
+    <p>We propose DreamTrajectory, a trajectory-guided action generation framework with world model alignment for mobile manipulation.</p>
+    <div class="links">
+      <a href="https://victor-roboneo.github.io/DreamTrajectory/" class="btn-accent"><i class="fas fa-globe"></i> Homepage</a>
+      <a href="https://arxiv.org/abs/2608.01381" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
     </div>
   </div>
 </div>
@@ -326,6 +348,10 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
     </div>
   </div>
 </div>
+</details>
+
+<details class="research-group">
+  <summary>Navigation &amp; SLAM <small>1 paper</small></summary>
 
 <div class='paper-box floating-card'>
   <div class='paper-box-image'>
@@ -344,10 +370,15 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
     </div>
   </div>
 </div>
+</details>
 
 <span class='anchor' id='competitions'></span>
 
 # <i class="fas fa-trophy"></i> Competitions
+
+<details class="research-group" open>
+  <summary>ICRA WBCD Challenge <small>2 editions</small></summary>
+
 <div class='paper-box floating-card paper-box--competition'>
   <div class='paper-box-image'>
     <div class="badge">ICRA 2026</div>
@@ -363,6 +394,24 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
     <p class="comp-media"><strong>Media: <a href="https://mp.weixin.qq.com/s/N-dUuNBCAGU_zsGAjGLVxw">AI科技评论</a> | <a href="https://mp.weixin.qq.com/s/jJLwNItTH3EQKAnQdG4jlQ">无限演化</a></strong></p>
   </div>
 </div>
+
+<div class='paper-box floating-card paper-box--competition'>
+  <div class='paper-box-image'>
+    <div class="badge">ICRA 2025</div>
+    <img src='images/2025_WBCD.gif' alt="WBCD challenge demo">
+  </div>
+  <div class='paper-box-text'>
+    <h3><a href="https://wbcdcompetition.github.io/2025/index.html">ICRA 2025 What Bimanuals Can Do (WBCD) Challenge</a></h3>
+    <p class="comp-track"><strong>Hierarchical Bimanual Manipulation Policy for Dining Room Service</strong></p>
+    <div class="authors"><a href="https://ericlee0224.github.io/">Weize Li</a>, Zhengxiao Han, <a href="https://davidlxu.github.io/">Lixin Xu</a>, <a href="https://changerc77.github.io/"><strong>Xiangyu Chen</strong></a>, <a href="https://harrisonbounds.github.io/">Harrison Bounds</a>, Chenrui Zhang, <a href="https://scholar.google.com/citations?user=RYKMFp4AAAAJ&hl=en">Yifan Xu</a></div>
+    <div class="venue"><em>ICRA 2025</em> 🏆 <span class="accent-text">The First Place</span> <a href="certificate/ICRA_2025_WBCD_certificate.pdf" class="cert-link"><b>(Certificate)</b></a></div>
+    <p class="comp-media"><strong>Media: <a href="https://mp.weixin.qq.com/s/SqlE_TpMyzCj3Us1R3L4NA">甲子光年</a> | <a href="https://mp.weixin.qq.com/s/GwJiwAKvZb0K-uHy2_rzBQ">36氪</a> | <a href="https://mp.weixin.qq.com/s/H26K-brCRXqNVZ-BScoC-g">机器之心</a> | <a href="https://mp.weixin.qq.com/s/Y-9wZm2Rwr_gLEelUgV39A">量子位</a> | <a href="https://mp.weixin.qq.com/s/hXL6lI4Mh4bpAi9OrABtEA">ARX方舟无限</a></strong></p>
+  </div>
+</div>
+</details>
+
+<details class="research-group">
+  <summary>Robot Warrior Challenge <small>2 tracks</small></summary>
 
 <div class='paper-box floating-card paper-box--competition'>
   <div class='paper-box-image'>
@@ -394,20 +443,10 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
     <div class="venue">🥉 <span class="accent-text">Third Place</span> & <span class="accent-text">Robot Warrior Speed Award</span> <a href="certificate/Teleoperation_Speed.png" class="cert-link"><b>(Certificate)</b></a></div>
   </div>
 </div>
+</details>
 
-<div class='paper-box floating-card paper-box--competition'>
-  <div class='paper-box-image'>
-    <div class="badge">ICRA 2025</div>
-    <img src='images/2025_WBCD.gif' alt="WBCD challenge demo">
-  </div>
-  <div class='paper-box-text'>
-    <h3><a href="https://wbcdcompetition.github.io/2025/index.html">ICRA 2025 What Bimanuals Can Do (WBCD) Challenge</a></h3>
-    <p class="comp-track"><strong>Hierarchical Bimanual Manipulation Policy for Dining Room Service</strong></p>
-    <div class="authors"><a href="https://ericlee0224.github.io/">Weize Li</a>, Zhengxiao Han, <a href="https://davidlxu.github.io/">Lixin Xu</a>, <a href="https://changerc77.github.io/"><strong>Xiangyu Chen</strong></a>, <a href="https://harrisonbounds.github.io/">Harrison Bounds</a>, Chenrui Zhang, <a href="https://scholar.google.com/citations?user=RYKMFp4AAAAJ&hl=en">Yifan Xu</a></div>
-    <div class="venue"><em>ICRA 2025</em> 🏆 <span class="accent-text">The First Place</span> <a href="certificate/ICRA_2025_WBCD_certificate.pdf" class="cert-link"><b>(Certificate)</b></a></div>
-    <p class="comp-media"><strong>Media: <a href="https://mp.weixin.qq.com/s/SqlE_TpMyzCj3Us1R3L4NA">甲子光年</a> | <a href="https://mp.weixin.qq.com/s/GwJiwAKvZb0K-uHy2_rzBQ">36氪</a> | <a href="https://mp.weixin.qq.com/s/H26K-brCRXqNVZ-BScoC-g">机器之心</a> | <a href="https://mp.weixin.qq.com/s/Y-9wZm2Rwr_gLEelUgV39A">量子位</a> | <a href="https://mp.weixin.qq.com/s/hXL6lI4Mh4bpAi9OrABtEA">ARX方舟无限</a></strong></p>
-  </div>
-</div>
+<details class="research-group">
+  <summary>CVPR ManiSkill-ViTac Challenge <small>1 edition</small></summary>
 
 <div class='paper-box floating-card paper-box--competition paper-box--media-stack'>
   <div class='paper-box-image'>
@@ -428,12 +467,17 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
     <p class="comp-media"><strong>Media: <a href="https://mp.weixin.qq.com/s/Tj4RPRPTz4ojt4wOJAh-qw">新智元</a></strong></p>
   </div>
 </div>
+</details>
 
 <span class='anchor' id='projects'></span>
 <span class='anchor' id='selected-projects'></span>
 <span class='anchor' id='skills'></span>
 
 # <i class="fas fa-diagram-project"></i> Projects
+
+<details class="research-group" open>
+  <summary>Mobile Manipulation <small>2 projects</small></summary>
+
 <div class='paper-box floating-card'>
   <div class='paper-box-image'>
     <div class="badge">YueXiu</div>
@@ -445,20 +489,6 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
     <p>Whole Body Control</p>
     <p>VR Teleoperation</p>
     <p><strong>Media: <a href="https://mp.weixin.qq.com/s/GrqOOWY30n4-WxFGR2AOSA">Yuexiu Property</a></strong></p>
-  </div>
-</div>
-
-<div class='paper-box floating-card'>
-  <div class='paper-box-image'>
-    <div class="badge">RL</div>
-    <img src='images/locomotion.gif' alt="Humanoid Unitree G1 RL locomotion" width="100%">
-  </div>
-  <div class='paper-box-text'>
-    <h3>Humanoid Unitree G1 RL locomotion</h3>
-    <div class="authors"><a href="https://changerc77.github.io/">Xiangyu Chen</a> (Independent Project)</div>
-    <p>Algorithm: Reinforcement Learning (PPO)</p>
-    <p>Simulation: Isaac Gym, Mujoco</p>
-    <p>I implemented reinforcement learning (PPO) algorithm using the <code>rsl_rl</code> library and Isaac Gym to train locomotion policy, and use Mujoco Simulation to test the policy.</p>
   </div>
 </div>
 
@@ -477,6 +507,43 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
     <p>Imitation Learning(ACT)</p>
     <p>Data Collection by Teleoperation System</p>
     <p>Whole-Body Control</p>
+  </div>
+</div>
+</details>
+
+<details class="research-group">
+  <summary>Locomotion <small>1 project</small></summary>
+
+<div class='paper-box floating-card'>
+  <div class='paper-box-image'>
+    <div class="badge">RL</div>
+    <img src='images/locomotion.gif' alt="Humanoid Unitree G1 RL locomotion" width="100%">
+  </div>
+  <div class='paper-box-text'>
+    <h3>Humanoid Unitree G1 RL locomotion</h3>
+    <div class="authors"><a href="https://changerc77.github.io/">Xiangyu Chen</a> (Independent Project)</div>
+    <p>Algorithm: Reinforcement Learning (PPO)</p>
+    <p>Simulation: Isaac Gym, Mujoco</p>
+    <p>I implemented reinforcement learning (PPO) algorithm using the <code>rsl_rl</code> library and Isaac Gym to train locomotion policy, and use Mujoco Simulation to test the policy.</p>
+  </div>
+</div>
+</details>
+
+<details class="research-group">
+  <summary>Navigation &amp; SLAM <small>8 projects</small></summary>
+
+<div class='paper-box floating-card'>
+  <div class='paper-box-image'>
+    <div class="badge">Swarm</div>
+    <img src='images/leader-follower.gif' alt="Leader-Follower multi-agent swarm" width="100%">
+  </div>
+  <div class='paper-box-text'>
+    <h3>Leader-Follower Multi-Agent Swarm (Sim2Real Transfer)</h3>
+    <p><a href="https://www.discover-lab.com/">DISCOVER Lab</a>, AIR, Tsinghua University</p>
+    <div class="authors"><a href="https://absrat.com/">Zhengxiao Han</a>, Jingtian Deng, <a href="https://linden713.github.io/">Chenghao Lin</a>, <strong>Xiangyu Chen</strong>, <a href="https://teoren0217.github.io/">Tianao Ren</a>, <a href="https://air.tsinghua.edu.cn/en/info/1046/1196.htm">Guyue Zhou</a></div>
+    <p>Lidar-based SLAM (Cartographer)</p>
+    <p>Pure Pursuit algorithm</p>
+    <p>High stability and obstacle avoidance ability</p>
   </div>
 </div>
 
@@ -528,21 +595,6 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
       <a href="https://github.com/YixFeng/Block-Map-Based-Localization" class="btn-accent"><i class="fab fa-github"></i> block-based-localizaton</a>
     </div>
     <p>Navigation (A* and TEB)</p>
-  </div>
-</div>
-
-<div class='paper-box floating-card'>
-  <div class='paper-box-image'>
-    <div class="badge">Swarm</div>
-    <img src='images/leader-follower.gif' alt="Leader-Follower multi-agent swarm" width="100%">
-  </div>
-  <div class='paper-box-text'>
-    <h3>Leader-Follower Multi-Agent Swarm (Sim2Real Transfer)</h3>
-    <p><a href="https://www.discover-lab.com/">DISCOVER Lab</a>, AIR, Tsinghua University</p>
-    <div class="authors"><a href="https://absrat.com/">Zhengxiao Han</a>, Jingtian Deng, <a href="https://linden713.github.io/">Chenghao Lin</a>, <strong>Xiangyu Chen</strong>, <a href="https://teoren0217.github.io/">Tianao Ren</a>, <a href="https://air.tsinghua.edu.cn/en/info/1046/1196.htm">Guyue Zhou</a></div>
-    <p>Lidar-based SLAM (Cartographer)</p>
-    <p>Pure Pursuit algorithm</p>
-    <p>High stability and obstacle avoidance ability</p>
   </div>
 </div>
 
@@ -611,8 +663,11 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
     <p>Sim2Real</p>
   </div>
 </div>
+</details>
 
-# <i class="fas fa-cube"></i> Simulation
+<details class="research-group" id="-simulation">
+  <summary>Simulation <small>2 projects</small></summary>
+
 <div class='paper-box floating-card'>
   <div class='paper-box-image'>
     <div class="badge">Gazebo</div>
@@ -638,7 +693,11 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
   </div>
 </div>
 
-# <i class="fas fa-industry"></i> Industrial Collaboration
+</details>
+
+<details class="research-group" id="-industrial-collaboration">
+  <summary>Industrial Collaboration <small>2 projects</small></summary>
+
 <div class='paper-box floating-card'>
   <div class='paper-box-image'>
     <div class="badge">iFlytek</div>
@@ -670,6 +729,8 @@ I'm <span class="accent-text">Xiangyu CHEN</span>, a final-year MPhil student at
     <p><strong>Result</strong>: In collaboration with Baidu, contributed to the release of the first Chinese white paper on vehicle-road cooperative technology: Key technologies and prospects of vehicle-road collaboration for autonomous driving.</p>
   </div>
 </div>
+
+</details>
 
 <span class='anchor' id='awards'></span>
 <span class='anchor' id='honors-and-awards'></span>
